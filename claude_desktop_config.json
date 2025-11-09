@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "multi-agent-orchestrator": {
+      "command": "python",
+      "args": [
+        "-m",
+        "src.mcp_server"
+      ],
+      "cwd": "/path/to/claude-multi-agent-orchestrator",
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}
