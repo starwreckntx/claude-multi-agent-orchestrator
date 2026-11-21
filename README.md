@@ -1,3 +1,15 @@
+```
+ _   _   _   _   _____        ___        _        ___     ____   ___    ____
+| | | | | | | | | ____|      ( _ )      | |      / _ \   / ___| |_ _|  / ___|
+| |_| | | | | | |  _|       / _ \/\     | |     | | | | | |  _   | |  | |
+|  _  | | |_| | | |___      \ (_> <     | |___  | |_| | | |_| |  | |  | |___
+|_| |_|  \___/  |_____|      \___/\/     |_____|  \___/   \____| |___|  \____|
+```
+
+> **[Hue & Logic Labs](https://www.hueandlogic.com)** · Maintained by [Joseph Byram (starwreckntx)](https://github.com/starwreckntx)
+
+---
+
 # Claude Multi-Agent Orchestrator
 
 An extension for the Claude Desktop App that transforms it into a central orchestrator for multi-agent collaboration. This tool enables Claude to delegate tasks and manage workflows across various external AI models, creating a powerful AI-to-AI and human collaborative environment.
